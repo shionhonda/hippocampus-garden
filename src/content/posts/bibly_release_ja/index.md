@@ -2,9 +2,9 @@
 title: "読書SNS「Bibly」をリリースしました"
 date: "2026-12-01T10:10:54.000Z"
 description: "読書SNS「Bibly」を作ったきっかけと主要機能を紹介します。"
-featuredImage: bibly_release/ogp.png
+featuredImage: bibly_release_ja/ogp.png
 tags: ["book", "web", "career"]
-slug: "bibly_release"
+slug: "bibly_release_ja"
 lang: "ja"
 ---
 
