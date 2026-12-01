@@ -1,9 +1,9 @@
 ---
-title: "I Built Bibly for People Who Read in Multiple Languages"
+title: "Introducing Bibly"
 date: "2026-12-01T10:10:54.000Z"
-description: "Why I built Bibly, a social reading app for tracking books across languages, reading translated reviews, and finding your next book."
+description: "I built Bibly to keep books in different languages on one shelf, read translated reviews, and talk to my AI librarian."
 featuredImage: bibly_release_en/ogp.png
-tags: ["book", "web"]
+tags: ["book", "web", "career"]
 slug: "bibly_release_en"
 lang: "en"
 ---
@@ -14,9 +14,9 @@ I've launched Bibly, the social reading app.
 
 I mostly read in Japanese, and sometimes in English. I used to use Booklog, a Japanese book-tracking service, alongside Goodreads. I had trouble finding English books on Booklog and Japanese books on Goodreads. I wanted to keep the novels I read in Japanese and the technical books I read in English on the same shelf. That's what led me to build Bibly.
 
-Bibly's interface and book catalog both support 14 languages. I can leave the interface in Japanese and still log the books I read in English.
+Bibly's interface and book catalog both support 14 languages, so I can use the interface in Japanese and still log the books I read in English.
 
-Reviews of a book's original edition and its translations appear on the same page, with automatic translation. If I'm deciding whether to read a foreign novel in Japanese, I can see what readers of the original thought of it. It works the other way around, too. Someone considering a manga series or a novel like _Convenience Store Woman_ or _Butter_ in translation can read reviews from people who read it in Japanese.[^1]
+Reviews of a book's original edition and its translations appear on the same page, with automatic translation. If I'm deciding whether to read a foreign novel in Japanese, I can see what readers of the original thought of it. It works the other way around, too. Someone considering a manga series or a novel like _Convenience Store Woman_ or _Butter_ in translation can read reviews from people who read it in Japanese.
 
 ## Finding my next book from the ones I've read
 
@@ -34,6 +34,4 @@ Bibly can recommend books in either Japanese or English for me. I use the site i
 
 I hope Bibly helps books that readers love in one country find their way onto bookshelves in another.
 
-If you're curious, take a look at [my bookshelf](https://bibly.page/en/users/shionhonda). If you'd like to start your own, you can [join Bibly](https://bibly.page/en) and add the novels, technical books, and manga you read. I'd love to hear what it's like to use and what features you'd like to see.
-
-[^1]: [Yukiko Kōnosu on the popularity of Japanese literature among English-language readers (in Japanese)](https://book.asahi.com/article/15561271)
+If you're curious, take a look at [my bookshelf](https://bibly.page/users/shionhonda). If you'd like to start your own, you can [join Bibly](https://bibly.page/) and add the novels, technical books, and manga you read. I'd love to hear what it's like to use and what features you'd like to see.
